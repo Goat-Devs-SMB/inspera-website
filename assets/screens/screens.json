@@ -10,17 +10,6 @@
   "large_bytes": 118234,
   "ar": 1.7778
  },
- "a01-contract": {
-  "file": "assets/screens/a01-contract.webp",
-  "width": 1200,
-  "height": 1156,
-  "bytes": 39920,
-  "large": "assets/screens/a01-contract-large.webp",
-  "large_width": 2200,
-  "large_height": 2120,
-  "large_bytes": 80068,
-  "ar": 1.0381
- },
  "a02-planner": {
   "file": "assets/screens/a02-planner.webp",
   "width": 1600,
@@ -119,17 +108,6 @@
   "large_height": 1620,
   "large_bytes": 124188,
   "ar": 1.7778
- },
- "a05-invoice": {
-  "file": "assets/screens/a05-invoice.webp",
-  "width": 1200,
-  "height": 1632,
-  "bytes": 59534,
-  "large": "assets/screens/a05-invoice-large.webp",
-  "large_width": 2200,
-  "large_height": 2992,
-  "large_bytes": 117490,
-  "ar": 0.7353
  },
  "a06-hiring": {
   "file": "assets/screens/a06-hiring.webp",

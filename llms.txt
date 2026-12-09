@@ -1,0 +1,37 @@
+# Inspera
+
+> Inspera (https://inspera.live/) is practice management software for architecture and interior design studios in India. It runs a studio on one platform: contracts and fees, project planning, timesheets, attendance and leave, expense claims, invoicing with GST, payroll, hiring, dashboards and reports. It is an SMB Catalyst product, made in India. It is studio software, not an examination or assessment platform.
+
+## What it covers
+
+- [Timesheets](https://inspera.live/timesheets/): A weekly timesheet for design studios: a row for each project and stage, the hours left in the budget on every row, approval, and a report of who has not filed.
+- [Expense claims](https://inspera.live/expense-claims/): Expense claims for design studios: several expenses in one sitting, each with its project and receipt, a flag for what the client pays back, and advances.
+- [Fee billing by stage](https://inspera.live/fee-billing/): Bill design fees by stage: a fee against every milestone, a stage that falls due on the client's approval, invoices raised from the stage with GST, and what is still to come.
+- [Attendance and leave](https://inspera.live/attendance-and-leave/): Attendance that knows about site days: a monthly calendar from punches or web check-in, a day on site logged against the project, leave balances and a team calendar.
+- [Hiring](https://inspera.live/hiring/): Run a studio's hiring in one pipeline: requisitions, openings, applicants with their resumes, interview rounds with feedback, and offers that become employee records.
+- [Project planning](https://inspera.live/project-planning/): Plan design projects by stage: a planner in four levels that opens from the contract, owners and dates on every task, progress that rolls up, and hours against the budget.
+- [Dashboards](https://inspera.live/dashboards/): What a principal sees: collections for the year, projections by quarter from milestone dates, debtors by age, project health and chargeability, read from live records.
+- [Reports](https://inspera.live/reports/): Reports that are already made: weekly timesheet compliance, missing timesheets, project hours with cost and margin, and utilisation. Out to Excel or CSV.
+- [Contracts and fees](https://inspera.live/contracts-and-fees/): One contract for each job, with a fee against every stage, templates by type of job, and a project created from the contract in one step.
+- [Payroll](https://inspera.live/payroll/): Payroll that starts from attendance and leave: salary structures, a monthly run with PF, ESI, professional tax and TDS, and salary slips staff download. Or keep payroll outside.
+- [Accounts and GST](https://inspera.live/accounts-and-gst/): The studio's books beside its projects: GST on every invoice, GSTR-1 and GSTR-3B data for your CA, purchases, journals, receivables, and profit and loss by project.
+
+## Who it is for
+
+- [For principals](https://inspera.live/for-principals/): What a principal gets from Inspera: each project's fee, collected, cost and margin on one page, projections by quarter, debtors by age and firm-wide reports.
+- [For studio managers](https://inspera.live/for-studio-managers/): What a studio manager gets from Inspera: who is late, on leave or on outdoor duty today, every pending approval in one card, timesheet compliance and overdue tasks.
+- [For project leads](https://inspera.live/for-project-leads/): What a project lead gets from Inspera: the planner, the team and areas, budgeted hours against hours used, and the client approval that makes a stage due.
+- [For designers](https://inspera.live/for-designers/): What a designer sees in Inspera: today's attendance, the week's timesheet, their projects and tasks, leave, expense claims and their own salary slip.
+- [For accounts](https://inspera.live/for-accounts/): What accounts gets from Inspera: invoices raised against contract milestones with GST, receipts matched to them, purchases, claims, and receivables by age.
+- [For HR](https://inspera.live/for-hr/): What HR gets from Inspera: employee records, shift and attendance rules, leave policies, payroll or the month's attendance summary, and hiring to offer.
+
+## More
+
+- [Features](https://inspera.live/features/): What Inspera covers for an architecture or interior design studio: contracts and fees, planning, timesheets, attendance, expenses, GST invoicing, payroll, hiring, dashboards.
+- [Getting started](https://inspera.live/getting-started/): How a studio moves to Inspera: we map how you work, configure it to match, bring in your people, running contracts and past invoices, and stay on for support.
+- [Your data](https://inspera.live/your-data/): Where a studio's records are kept in Inspera, what each role sees, the history kept on every record, and how lists and reports come out to Excel or CSV.
+- [Questions](https://inspera.live/questions/): What Inspera is, who it is for, what it covers, who sees what, how a studio gets started and where the data is kept.
+
+## Seeing it
+
+- [Request a walkthrough](https://inspera.live/#walkthrough): we show Inspera on a project like yours.

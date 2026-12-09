@@ -1,0 +1,146 @@
+/* The topic pages and the questions page (tools/build_pages.py). Plain reading pages: no script, no motion.
+   Colours, type and the button are the home page's (assets/site.css), repeated here so these pages load 5 KB, not 150. */
+@font-face{font-family:'DM Serif Display';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/dm-serif-display-400.woff2) format('woff2')}
+@font-face{font-family:'DM Serif Display';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/dm-serif-display-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Roboto';font-style:normal;font-weight:100 900;font-stretch:100%;font-display:swap;src:url(fonts/roboto-latin-var.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-mono-400.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-500.woff2) format('woff2')}
+
+:root{
+  --paper:#F6F3F8; --paper-2:#FBFAFD; --ink:#1B1530; --ink-2:#3A3350; --muted:#625B71;
+  --purple:#4F378A; --red:#B63A27; --hair:rgba(27,21,48,.17); --hair-2:rgba(27,21,48,.09);
+  --serif:'DM Serif Display',Georgia,'Times New Roman',serif;
+  --sans:'Roboto',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  --gutter:clamp(20px,4.2vw,64px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img,svg{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit}
+::selection{background:var(--purple);color:#fff}
+:focus-visible{outline:2px solid var(--purple);outline-offset:3px;border-radius:2px}
+.defs{position:absolute}
+.skip{position:fixed;left:16px;top:-80px;z-index:200;background:var(--ink);color:#fff;padding:12px 18px;font-size:.9rem;text-decoration:none;border-radius:2px}
+.skip:focus{top:16px}
+.wrap{max-width:1080px;margin-inline:auto;padding-inline:var(--gutter)}
+
+/* the bar */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,243,248,.94);border-bottom:1px solid var(--hair-2)}
+.bar__in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.bar__brand{display:block;color:var(--ink);text-decoration:none}
+.logo{height:30px;width:auto}
+.bar .lg-in{color:var(--purple)}
+.bar__links{display:flex;align-items:center;gap:clamp(14px,2.4vw,28px);font-size:.92rem}
+.bar__links a{text-decoration:none}
+.bar__links a:not(.btn):hover{color:var(--purple)}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 1.6em;background:var(--purple);color:#fff;font-size:.98rem;font-weight:500;letter-spacing:.005em;text-decoration:none;border-radius:2px}
+.btn:hover{background:#3F2B72}
+.btn--sm{min-height:40px;padding:0 1.1em;font-size:.85rem}
+.btn--light{background:#fff;color:var(--purple)}
+.btn--light:hover{background:#EFEAF8}
+
+/* the page */
+.page{padding-top:clamp(28px,5vw,56px);padding-bottom:clamp(56px,9vw,110px)}
+.crumb{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.crumb a{text-decoration:none}
+.crumb a:hover{color:var(--purple)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,5.2vw,3.6rem);line-height:1.08;letter-spacing:-.01em;max-width:17em}
+.lede{font-size:clamp(1.1rem,1.9vw,1.3rem);line-height:1.5;color:var(--ink-2);max-width:40em;margin-top:22px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,2.8vw,2rem);line-height:1.2}
+
+/* how it runs today, and in Inspera */
+.pair{display:grid;gap:22px;margin-top:clamp(36px,6vw,64px)}
+.today,.inspera{background:var(--paper-2);border:1px solid var(--hair);padding:clamp(20px,3vw,32px)}
+.today{border-top:3px solid var(--red)}
+.inspera{border-top:3px solid var(--purple)}
+.pair h2{font-family:var(--mono);font-size:.76rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+.today h2{color:var(--red)}
+.inspera h2{color:var(--purple)}
+.pair li{padding:10px 0;border-bottom:1px solid var(--hair-2)}
+.pair li:last-child{border-bottom:0;padding-bottom:0}
+.today li{font-family:var(--serif);font-style:italic;font-size:1.2rem;line-height:1.35}
+.inspera li{position:relative;padding-left:28px;font-size:1rem;line-height:1.5}
+.inspera li::before{content:"";position:absolute;left:2px;top:1.05em;width:13px;height:7px;border-left:2px solid var(--purple);border-bottom:2px solid var(--purple);transform:rotate(-45deg)}
+@media (min-width:860px){.pair{grid-template-columns:5fr 7fr;gap:28px;align-items:start}}
+
+/* the screen */
+.screen{margin-top:clamp(36px,6vw,64px)}
+.screen a{display:block;border:1px solid var(--hair);background:#fff;box-shadow:0 18px 40px -22px rgba(27,21,48,.35)}
+.screen img{width:100%}
+.screen--tall a{max-width:560px}
+.screen figcaption{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;margin-top:12px;font-family:var(--mono);font-size:.74rem;letter-spacing:.04em;color:var(--muted)}
+.screen figcaption b{background:var(--purple);color:#fff;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px}
+.screen figcaption span{flex-basis:100%}
+
+/* questions, roles, about, related */
+.qa,.who,.about,.more{margin-top:clamp(40px,6.5vw,72px);max-width:46em}
+.qa h3{font-family:var(--sans);font-size:1.12rem;font-weight:600;line-height:1.35;margin-top:26px}
+.qa p{margin-top:8px;color:var(--ink-2)}
+.qa p a{color:var(--purple);text-underline-offset:.2em;white-space:nowrap}
+.who dl{margin-top:18px;border-top:1px solid var(--hair)}
+.who dt{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--purple);padding-top:14px}
+.who dd{padding:4px 0 14px;border-bottom:1px solid var(--hair-2);color:var(--ink-2)}
+.about p{margin-top:14px;color:var(--ink-2)}
+.more ul{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.more a{display:inline-block;padding:9px 14px;border:1px solid var(--hair);background:var(--paper-2);text-decoration:none;font-size:.95rem}
+.more a:hover{border-color:var(--purple);color:var(--purple)}
+
+/* single lists, steps, rooms and cards (the role, getting-started, data and features pages) */
+.list,.steps,.rooms,.cards{margin-top:clamp(36px,6vw,64px)}
+.list ul{margin-top:16px;max-width:46em;background:var(--paper-2);border:1px solid var(--hair);border-top:3px solid var(--purple);padding:clamp(10px,2vw,18px) clamp(20px,3vw,32px)}
+.list li{position:relative;padding:11px 0 11px 28px;border-bottom:1px solid var(--hair-2);line-height:1.5}
+.list li:last-child{border-bottom:0}
+.list li::before{content:"";position:absolute;left:2px;top:1.2em;width:13px;height:7px;border-left:2px solid var(--purple);border-bottom:2px solid var(--purple);transform:rotate(-45deg)}
+.steps ol{list-style:none;margin:16px 0 0;padding:0;counter-reset:step;display:grid;gap:14px;max-width:46em}
+.steps li{counter-increment:step;position:relative;padding:16px 20px 16px 64px;background:var(--paper-2);border:1px solid var(--hair);line-height:1.5}
+.steps li::before{content:counter(step);position:absolute;left:22px;top:13px;font-family:var(--serif);font-size:1.8rem;line-height:1;color:var(--purple)}
+.steps b{display:block;font-family:var(--mono);font-size:.76rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--purple);margin-bottom:4px}
+.rooms dl{margin-top:16px;max-width:46em;border-top:1px solid var(--hair)}
+.rooms dl>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:4px 18px;padding:12px 0;border-bottom:1px solid var(--hair-2)}
+.rooms dt{font-weight:600}
+.rooms dd{color:var(--ink-2)}
+.rooms dd a{color:var(--purple);text-underline-offset:.2em}
+.rooms .is-none dt,.rooms .is-none dd{color:var(--muted);font-weight:400}
+.cards{display:grid;gap:18px}
+.card{background:var(--paper-2);border:1px solid var(--hair);border-top:3px solid var(--purple);padding:clamp(18px,2.6vw,28px)}
+.card h2{font-size:1.5rem}
+.card p{margin-top:8px;color:var(--ink-2)}
+.card ul{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.card a{display:inline-block;padding:7px 12px;border:1px solid var(--hair);background:#fff;text-decoration:none;font-size:.92rem}
+.card a:hover{border-color:var(--purple);color:var(--purple)}
+.who dt a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+.who dt a:hover{color:var(--ink)}
+@media (min-width:760px){.cards{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.rooms dl>div{grid-template-columns:1fr}}
+
+/* the walkthrough band and the footer */
+.cta{background:var(--purple);color:#fff;padding:clamp(48px,8vw,96px) 0}
+.cta h2{font-size:clamp(1.9rem,4.4vw,3rem)}
+.cta p{margin:14px 0 26px;max-width:36em;color:#E4DCF5;font-size:1.08rem}
+.cta :focus-visible,.foot :focus-visible{outline-color:#fff}
+.foot{background:#120E22;color:#F4F0FA;padding:44px 0 56px}
+.foot__in{display:grid;gap:16px}
+.foot__brand{display:block;width:max-content;color:#fff;text-decoration:none}
+.foot .logo{height:28px}
+.foot__h{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#B5ADCC;margin-bottom:10px}
+.foot__nav ul{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.92rem}
+.foot__nav ul+.foot__h{margin-top:18px}
+.foot__nav a{color:#F4F0FA;text-decoration:none;display:inline-block;padding:3px 0}
+.foot__nav a:hover{text-decoration:underline}
+.foot__p{font-size:.86rem;color:#B5ADCC;max-width:44em;line-height:1.5}
+.foot__p a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.foot__p a:hover{color:#fff}
+
+@media (max-width:680px){.bar__links a[href="../"]{display:none}}
+@media (max-width:520px){
+  .bar__links a[href="../features/"]{display:none}
+  .bar__links{gap:12px;font-size:.86rem}
+  .btn--sm{padding:0 .8em;font-size:.8rem;white-space:nowrap}
+  .logo{height:26px}
+}
+@media (max-width:380px){.bar__links a[href="../questions/"]{display:none}}
+@media print{.bar,.cta{display:none}}

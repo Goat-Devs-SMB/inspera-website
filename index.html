@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inspera — the operating system for architecture and interior-design studios</title>
+<title>Inspera: practice management software for architecture and interior design studios</title>
 <meta name="description" content="Inspera runs an architecture or interior-design studio on one platform: contracts and fees, the planner, timesheets, attendance and leave, invoicing with GST, payroll, hiring and dashboards.">
+<link rel="canonical" href="https://inspera.live/">
+<meta name="robots" content="max-snippet:-1,max-image-preview:large">
 <meta name="theme-color" content="#F6F3F8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net 'sha256-Q+Wb2ibISw7PXurcgVd+KvUj8XWet71f4ATkdTUZpfk='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'">
 
@@ -32,9 +34,11 @@
 <link rel="preload" href="assets/fonts/roboto-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-serif-display-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=2026-11-24b">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-09">
 
 <script>/*boot*/(function(){var d=document.documentElement,w=window,q=function(s){return w.matchMedia&&w.matchMedia(s).matches};d.classList.remove('no-js');d.classList.add('js');var p=/[?&]mode=(still|flow|cinema)/.exec(location.search),W=w.innerWidth,H=w.innerHeight,a=W/H,still=q('(prefers-reduced-motion: reduce)'),wide=W>=1100&&H>=720&&a>=1.25,m=p?p[1]:still?'still':wide?'cinema':'flow',c=function(v,lo,hi){return Math.max(lo,Math.min(hi,v))},tx=c(1+(a-1.6)*.4,1,1.18),s=d.style;d.setAttribute('data-mode',m);s.setProperty('--k',c(Math.min(W/1440,(H-136)/764),.6,1.5).toFixed(4));s.setProperty('--tx',tx.toFixed(3));s.setProperty('--tc',(33+(tx-1)*72).toFixed(2)+'em');if(m!=='still'){d.classList.add('anim');w.__failsafe=setTimeout(function(){d.classList.remove('anim');d.setAttribute('data-mode','still')},6000)}if(m==='cinema'&&q('(hover:hover) and (pointer:fine)')){var l=document.createElement('link');l.rel='preconnect';l.href='https://cdn.jsdelivr.net';l.crossOrigin='anonymous';document.head.appendChild(l)}})();</script>
+<!-- For search engines: who Inspera is and its two social accounts. Data only, not run as script. -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://inspera.live/#org","name":"Inspera","url":"https://inspera.live/","logo":"https://inspera.live/assets/logo/inspera-app-icon-180.png","description":"Practice-management software for architecture and interior-design studios. An SMB Catalyst product, made in India.","disambiguatingDescription":"Studio and practice management software for architecture and interior design firms in India, at inspera.live.","areaServed":"IN","parentOrganization":{"@type":"Organization","name":"SMB Catalyst","url":"https://smbcatalyst.com/"},"sameAs":["https://www.linkedin.com/company/inspera-live","https://www.instagram.com/inspera.live/"]},{"@type":"WebSite","@id":"https://inspera.live/#site","url":"https://inspera.live/","name":"Inspera","inLanguage":"en-IN","publisher":{"@id":"https://inspera.live/#org"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -60,6 +64,7 @@
     <a href="#journey">The journey</a>
     <a href="#roles">Roles</a>
     <a href="#setup">Set-up</a>
+    <a href="features/">Features</a>
   </nav>
   <a class="btn btn--sm nav__cta" href="#walkthrough" data-magnetic>Request a walkthrough</a>
   <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="sr-only">Menu</span><i aria-hidden="true"></i></button>
@@ -71,7 +76,8 @@
     <a href="#journey"><span>02</span>The journey</a>
     <a href="#roles"><span>03</span>Roles</a>
     <a href="#setup"><span>04</span>Set-up</a>
-    <a href="#walkthrough"><span>05</span>Request a walkthrough</a>
+    <a href="features/"><span>05</span>Features</a>
+    <a href="#walkthrough"><span>06</span>Request a walkthrough</a>
   </nav>
 </div>
 
@@ -220,7 +226,7 @@
         <div class="cover">
           <p class="kicker" data-reveal><span class="kicker__no">Sheets A-01 to A-07</span>The drawing set</p>
           <h2 id="journey-h" class="display cover__h" data-split>The life of a project, in one line.</h2>
-          <p class="cover__intro" data-reveal>Seven sheets. Each is a part of Inspera you can use today. What we are still building is drawn dashed, and said so.</p>
+          <p class="cover__intro" data-reveal>Seven sheets. Each is a part of Inspera you can use today. What we are still building is drawn dashed, and said so. <a class="cover__more" href="features/">See everything Inspera covers</a>.</p>
           <div class="cover__cols">
             <nav class="dlist" aria-label="Drawing list" data-reveal>
               <ol>
@@ -239,7 +245,6 @@
                 <div><dt><i class="lg lg--live" aria-hidden="true"></i>Solid line</dt><dd><span class="tag tag--live">Live</span> In the product today.</dd></div>
                 <div><dt><i class="lg lg--dev" aria-hidden="true"></i>Dashed line</dt><dd><span class="tag tag--dev">In development</span> On the drawing board. Not in the product yet.</dd></div>
                 <div><dt><span class="lgt lgt--app" aria-hidden="true">App</span>On a screen</dt><dd>The App: where the studio works every day.</dd></div>
-                <div><dt><span class="lgt lgt--desk" aria-hidden="true">Desk</span>On a screen</dt><dd>The Desk: accounts, HR and administration. It is ERPNext.</dd></div>
               </dl>
               <p class="legend__note">The screens are Inspera&rsquo;s own, shown with demo data: every name and figure in them is made up. Select a screen to see it larger.</p>
             </div>
@@ -274,15 +279,11 @@
             </div>
           </div>
           <figure class="sheet__fig">
-            <div class="vg vg--contract" data-illustrates="C-01 C-06 P-06 P-07">
-             <div class="shot shot--a01" data-n="2">
+            <div class="vg vg--contract" data-illustrates="P-06 P-07">
+             <div class="shot shot--a01" data-n="1">
              <figure class="scr scr--a scr--app" data-area="App" data-title="Project overview" style="--ar:1.7778">
               <a class="scr__open" href="assets/screens/a01-overview-large.webp" data-large="assets/screens/a01-overview-large.webp" data-vw="1440" aria-label="Project overview, App. Open the screen larger."><img src="assets/screens/a01-overview.webp" width="1600" height="900" alt="The Overview of a project in Inspera: its five milestones with their service category, completion and contract, planned and actual end dates; the client; budgeted hours by designation against hours used; areas by floor; and the team." loading="lazy" decoding="async"></a>
               <figcaption class="scr__cap"><span class="scr__area">App</span><span>Project overview</span></figcaption>
-             </figure>
-             <figure class="scr scr--b scr--desk" data-area="Desk" data-title="Contract" style="--ar:1.0381">
-              <a class="scr__open" href="assets/screens/a01-contract-large.webp" data-large="assets/screens/a01-contract-large.webp" data-vw="1100" aria-label="Contract, Desk. Open the screen larger."><img src="assets/screens/a01-contract.webp" width="1200" height="1156" alt="The contract form in the Desk: customer, status, square feet, category, classification and typology on the left; company, project value, contract type, template, the signed contract PDF, completion and contract lead on the right; then the contract period." loading="lazy" decoding="async"></a>
-              <figcaption class="scr__cap"><span class="scr__area">Desk</span><span>Contract</span></figcaption>
              </figure>
              </div>
              <div class="sign">
@@ -497,15 +498,11 @@
             </div>
           </div>
           <figure class="sheet__fig">
-            <div class="vg vg--money" data-illustrates="M-01 M-02 M-06 M-07">
-             <div class="shot shot--a05" data-n="2">
+            <div class="vg vg--money" data-illustrates="M-02 M-06">
+             <div class="shot shot--a05" data-n="1">
              <figure class="scr scr--a scr--app" data-area="App" data-title="Project finances" style="--ar:1.7778">
               <a class="scr__open" href="assets/screens/a05-finances-large.webp" data-large="assets/screens/a05-finances-large.webp" data-vw="1440" aria-label="Project finances, App. Open the screen larger."><img src="assets/screens/a05-finances.webp" width="1600" height="900" alt="The Finances page of a project in Inspera: the contract, the project&rsquo;s fee, collections, timesheet cost and margin, and its milestone table showing for each milestone the invoice date, the amount invoiced, the payment received, what is pending and the status." loading="lazy" decoding="async"></a>
               <figcaption class="scr__cap"><span class="scr__area">App</span><span>Project finances</span></figcaption>
-             </figure>
-             <figure class="scr scr--b scr--desk" data-area="Desk" data-title="Sales invoice" style="--ar:0.7353">
-              <a class="scr__open" href="assets/screens/a05-invoice-large.webp" data-large="assets/screens/a05-invoice-large.webp" data-vw="1100" aria-label="Sales invoice, Desk. Open the screen larger."><img src="assets/screens/a05-invoice.webp" width="1200" height="1632" alt="A sales invoice in the Desk, marked Paid: the customer, the contract and the milestone it is raised against, one line for architectural design services, and the tax table with CGST and SGST at 9 % each." loading="lazy" decoding="async"></a>
-              <figcaption class="scr__cap"><span class="scr__area">Desk</span><span>Sales invoice</span></figcaption>
              </figure>
              </div>
              <svg class="gline gline--rail" viewBox="0 0 640 86" data-in="0,62" data-out="640,14" aria-hidden="true" focusable="false">
@@ -591,7 +588,7 @@
                 <li data-claim="D-05" data-status="live"><span class="sch__ref">D-05</span><span class="sch__item">Chargeability: billable hours by person and by team.</span><span class="sch__st"><span class="tag tag--live">Live</span></span></li>
                 <li data-claim="D-06" data-status="live"><span class="sch__ref">D-06</span><span class="sch__item">Timesheet reports in the App: Weekly Compliance, Monthly Summary, Missing Timesheets, Project Hours and Utilization.</span><span class="sch__st"><span class="tag tag--live">Live</span></span></li>
                 <li data-claim="D-07" data-status="live"><span class="sch__ref">D-07</span><span class="sch__item">Project Hours adds each project&rsquo;s cost and its contract&rsquo;s invoiced, collected, outstanding and margin to date.</span><span class="sch__st"><span class="tag tag--live">Live</span></span></li>
-                <li data-claim="D-08" data-status="live"><span class="sch__ref">D-08</span><span class="sch__item">Reports export to Excel or CSV; a Desk report can arrive by email on a schedule.</span><span class="sch__st"><span class="tag tag--live">Live</span></span></li>
+                <li data-claim="D-08" data-status="live"><span class="sch__ref">D-08</span><span class="sch__item">Reports export to Excel or CSV; a back-office report can arrive by email on a schedule.</span><span class="sch__st"><span class="tag tag--live">Live</span></span></li>
                 <li data-claim="D-09" data-status="live"><span class="sch__ref">D-09</span><span class="sch__item">Build a report from any list: choose columns, filter, group, total and save it for the firm.</span><span class="sch__st"><span class="tag tag--live">Live</span></span></li>
                 <!-- /claims:a07.schedule -->
               </ol>
@@ -825,7 +822,7 @@
       <ol class="anotes__l">
         <!-- claims:roles.notes -->
         <li data-claim="R-01" data-status="live"><span>The sidebar lists only what a person&rsquo;s role allows.</span><span class="tag tag--live">Live</span></li>
-        <li data-claim="R-02" data-status="live"><span>Most staff work only in the App. The Desk, where finance, HR and administration happen, never appears for them.</span><span class="tag tag--live">Live</span></li>
+        <li data-claim="R-02" data-status="live"><span>Most staff work only in the App. The back office, where finance, HR and administration happen, never appears for them.</span><span class="tag tag--live">Live</span></li>
         <li data-claim="R-03" data-status="live"><span>A project&rsquo;s Finances tab is switched on person by person, project by project.</span><span class="tag tag--live">Live</span></li>
         <li data-claim="R-05" data-status="live"><span>Anyone with reportees gets the Team views and the team&rsquo;s pending requests; no separate role is needed.</span><span class="tag tag--live">Live</span></li>
         <li data-claim="R-06" data-status="live"><span>Role profiles by designation: change a profile and everyone on it follows.</span><span class="tag tag--live">Live</span></li>
@@ -875,11 +872,10 @@
         <!-- claims:setup.notes -->
         <li data-claim="I-01" data-status="live" data-kind="fact"><span class="gnotes__n" aria-hidden="true">1</span><span>Managed SaaS. Inspera runs in the browser; there is nothing to install or maintain.</span></li>
         <li data-claim="I-02" data-status="live" data-kind="fact"><span class="gnotes__n" aria-hidden="true">2</span><span>Hosted on AWS servers in Mumbai, India.</span></li>
-        <li data-claim="I-07" data-status="live" data-kind="fact"><span class="gnotes__n" aria-hidden="true">3</span><span>Built on ERPNext, a mature open-source ERP. Finance, accounting, GST, payroll and HR run on a proven backbone we did not reinvent; Inspera adds the studio on top — contracts, milestones, the planner and the App.</span></li>
-        <li data-claim="I-03" data-status="live" data-kind="fact"><span class="gnotes__n" aria-hidden="true">4</span><span>Your data stays yours. Lists and reports export to Excel or CSV.</span></li>
-        <li data-claim="I-04" data-status="live" data-kind="fact"><span class="gnotes__n" aria-hidden="true">5</span><span>Your studio gets its own address, in the form yourstudio.inspera.live.</span></li>
-        <li data-claim="I-05" data-status="live" data-kind="feature"><span class="gnotes__n" aria-hidden="true">6</span><span>In the Desk, every record keeps its history: who changed which field, from what to what, and when.</span><span class="tag tag--live">Live</span></li>
-        <li data-claim="I-06" data-status="live" data-kind="feature"><span class="gnotes__n" aria-hidden="true">7</span><span>Bulk import for the move: people, contracts with their milestones, tasks and attendance come in from a sheet, with a preview and an error log.</span><span class="tag tag--live">Live</span></li>
+        <li data-claim="I-03" data-status="live" data-kind="fact"><span class="gnotes__n" aria-hidden="true">3</span><span>Your data stays yours. Lists and reports export to Excel or CSV.</span></li>
+        <li data-claim="I-04" data-status="live" data-kind="fact"><span class="gnotes__n" aria-hidden="true">4</span><span>Your studio gets its own web address.</span></li>
+        <li data-claim="I-05" data-status="live" data-kind="feature"><span class="gnotes__n" aria-hidden="true">5</span><span>In the back office, every record keeps its history: who changed which field, from what to what, and when.</span><span class="tag tag--live">Live</span></li>
+        <li data-claim="I-06" data-status="live" data-kind="feature"><span class="gnotes__n" aria-hidden="true">6</span><span>Bulk import for the move: people, contracts with their milestones, tasks and attendance come in from a sheet, with a preview and an error log.</span><span class="tag tag--live">Live</span></li>
         <!-- /claims:setup.notes -->
       </ol>
     </div>
@@ -955,8 +951,10 @@
 <footer class="foot" data-theme="ink">
   <div class="wrap foot__in">
     <a class="foot__brand" href="#top" aria-label="Inspera, back to the top"><svg class="foot__logo" viewBox="13 2.25 400.038 123.269" aria-hidden="true" focusable="false"><use href="#lgi"/><use href="#lgw"/></svg></a>
+    <!-- pages:start -->
+    <nav class="foot__nav" aria-label="Pages"><p class="foot__h">What Inspera does</p><ul><li><a href="timesheets/">Timesheets</a></li><li><a href="expense-claims/">Expense claims</a></li><li><a href="fee-billing/">Fee billing by stage</a></li><li><a href="attendance-and-leave/">Attendance and leave</a></li><li><a href="hiring/">Hiring</a></li><li><a href="project-planning/">Project planning</a></li><li><a href="dashboards/">Dashboards</a></li><li><a href="reports/">Reports</a></li><li><a href="contracts-and-fees/">Contracts and fees</a></li><li><a href="payroll/">Payroll</a></li><li><a href="accounts-and-gst/">Accounts and GST</a></li></ul><p class="foot__h">Who it is for</p><ul><li><a href="for-principals/">Principals</a></li><li><a href="for-studio-managers/">Studio managers</a></li><li><a href="for-project-leads/">Project leads</a></li><li><a href="for-designers/">Designers</a></li><li><a href="for-accounts/">Accounts</a></li><li><a href="for-hr/">HR</a></li></ul><p class="foot__h">More</p><ul><li><a href="features/">Features</a></li><li><a href="getting-started/">Getting started</a></li><li><a href="your-data/">Your data</a></li><li><a href="questions/">Questions</a></li></ul></nav><p class="foot__p foot__follow">Follow Inspera: <a href="https://www.linkedin.com/company/inspera-live" rel="noopener me">LinkedIn</a> · <a href="https://www.instagram.com/inspera.live/" rel="noopener me">Instagram</a></p>
+    <!-- pages:end -->
     <p class="foot__p">Inspera is an <a href="https://smbcatalyst.com/" target="_blank" rel="noopener">SMB Catalyst</a> product, made in India for architecture and interior-design studios.</p>
-    <p class="foot__p foot__status foot__tm">ERPNext is a trademark of Frappe Technologies Pvt. Ltd. Inspera is an independent product, not affiliated with or endorsed by Frappe.</p>
     <p class="foot__p foot__c">&copy; 2026 Inspera. All rights reserved.</p>
   </div>
 </footer>
@@ -965,6 +963,6 @@
 
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
-<script defer src="assets/site.js?v=2026-11-24b"></script>
+<script defer src="assets/site.js?v=2026-12-09"></script>
 </body>
 </html>

@@ -238,6 +238,7 @@ html:not([data-mode="cinema"]) :is(.problem,.roles,.setup,.close) .wrap,html:not
 
 .cover__h{margin-top:.5em;max-width:10em}
 .cover__intro{margin-top:clamp(20px,3.4vh,36px);max-width:31em;font-size:clamp(1.08rem,1.5vw,1.3rem);line-height:1.5;font-weight:300;color:var(--ink-2)}
+.cover__more{color:var(--purple);font-weight:400;text-decoration-thickness:1px;text-underline-offset:.22em;white-space:nowrap}
 .cover__cols{margin-top:clamp(28px,5vh,56px);display:grid;gap:36px}
 .dlist ol{border-top:1px solid var(--hair)}
 .dlist a{display:grid;grid-template-columns:4.2em 1fr auto;align-items:baseline;gap:.6em;padding:.72em 0;border-bottom:1px solid var(--hair);text-decoration:none;transition:padding .5s var(--ease),color .3s}
@@ -257,7 +258,7 @@ html:not([data-mode="cinema"]) :is(.problem,.roles,.setup,.close) .wrap,html:not
 .lg--dev{border-top-style:dashed}
 .lg--soon{border-top-style:dotted}
 .lgt{flex:none;display:inline-block;min-width:3.4em;text-align:center;font-family:var(--mono);font-size:.78em;font-weight:500;letter-spacing:.07em;text-transform:uppercase;line-height:1.5;padding:.1em .5em;border-radius:2px;color:#fff;background:var(--purple)}
-.lgt--desk{background:var(--ink)}
+
 .legend__note{margin-top:1.1em;padding-top:.9em;border-top:1px solid var(--hair-2);font-family:var(--mono);font-size:.68em;letter-spacing:.05em;color:var(--muted)}
 
 /* a sheet */
@@ -491,6 +492,12 @@ html:not([data-mode="cinema"]) .close__mark{margin-left:calc(var(--spine-x) - va
 .foot__status{font-family:var(--mono);font-size:.72rem;letter-spacing:.03em}
 .foot__p a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
 .foot__p a:hover{color:#fff}
+/* the footer's links to the topic pages (written by tools/build_pages.py) */
+.foot__h{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#B5ADCC;margin-bottom:10px}
+.foot__nav ul{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.92rem}
+.foot__nav ul+.foot__h{margin-top:18px}
+.foot__nav a{color:#F4F0FA;text-decoration:none;display:inline-block;padding:3px 0}
+.foot__nav a:hover{text-decoration:underline}
 
 /* ==========================================================================
    Wider stacked layout (still mode on a desktop, tablets)
@@ -770,6 +777,8 @@ html[data-mode="cinema"] .foot__status{font-size:.62rem;grid-column:1;grid-row:2
 html[data-mode="cinema"] .foot__c{grid-column:2;grid-row:1/span 2;align-self:center}
 html[data-mode="cinema"] .foot__tm{grid-row:2;opacity:.82}
 html[data-mode="cinema"] .foot__brand{display:none}
+/* the links to the topic pages stay in the page for search engines, but the laptop footer is one fixed strip with no room for them */
+html[data-mode="cinema"] .foot__nav,html[data-mode="cinema"] .foot__follow{display:none}
 
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
@@ -785,7 +794,7 @@ html.lenis,html.lenis body{height:auto}
 /* ==========================================================================
    SCREENS (the third version, 21 Nov 2026)
    Each sheet shows whole screens of the product, one laid over the other: .scr--a behind, .scr--b in front
-   (.scr--c where there is a third). Every screen carries a tag naming where it lives (App, Desk, Mobile app)
+   (.scr--c where there is a third). Every screen carries a tag naming where it lives (App, Mobile app)
    and what it is, and opens larger when it is selected (the viewer, .lb). The sheet's gesture line follows
    underneath. Sizes are in the figure's own units (cqw, cqh), so the composition holds at any size.
    Pictures: assets/screens/.
@@ -805,7 +814,6 @@ html.lenis,html.lenis body{height:auto}
 .scr__cap{position:absolute;z-index:1;left:.9em;top:0;transform:translateY(-58%);display:flex;align-items:center;max-width:calc(100% - 1.8em);font-family:var(--mono);font-size:.74em;line-height:1.5;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;color:var(--muted);background:var(--paper-2);border:1px solid #C9C2D8;border-radius:2px;pointer-events:none}
 .scr__cap>span{padding:.16em .62em;overflow:hidden;text-overflow:ellipsis}
 .scr__area{flex:none;color:#fff;background:var(--purple);font-weight:500}
-.scr--desk .scr__area{background:var(--ink)}
 .scr__cap .tag{flex:none;margin:0 .45em 0 -.1em;font-size:.86em}
 /* the phone app's screens: together in one group (.phones) at the figure's lower right, one label over them,
    a title under each. A plain bezel; dashed around it while the app is in development, as everywhere on the page. */
@@ -820,10 +828,8 @@ html.lenis,html.lenis body{height:auto}
 .scr__group .scr__area{padding:.16em .62em;border-radius:2px}
 .scr__group .tag{font-size:.86em}
 /* per sheet */
-.shot--a01 .scr--a{--w:74cqw;--h:70cqh}
-.shot--a01 .scr--b{--w:50cqw;--h:92cqh}
-.shot--a05 .scr--a{--w:76cqw;--h:72cqh}
-.shot--a05 .scr--b{--w:42cqw;--h:100cqh}
+/* A-01 and A-05 show one whole screen, centred */
+.shot--a01 .scr--a,.shot--a05 .scr--a{--w:94cqw;--h:88cqh;--sw:min(var(--w),calc(var(--h)*var(--ar,1.778)));left:calc((100cqw - var(--sw))/2);top:calc((100cqh - var(--sw)/var(--ar,1.778))/2)}
 .shot--a04 .scr--a{--w:60cqw;--h:60cqh}
 .vg--site .gline--site,.vg--people .gline--pipe{grid-row:auto;margin-top:0}
 .roll{display:flex;align-items:center;gap:1.2em}

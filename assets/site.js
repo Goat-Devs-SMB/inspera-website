@@ -1188,7 +1188,7 @@
   /* ------------------------------------------------------------------------
      The viewer: a selected screen at reading size, with the next and the previous one a key away.
      Works in every mode and without the animation library. A screen is a link to its picture, so
-     without this script it still opens. A long form (the Desk) scrolls inside the viewer.
+     without this script it still opens. A long screen scrolls inside the viewer.
      ------------------------------------------------------------------------ */
   function initViewer() {
     const links = $$('a.scr__open'); if (!links.length) return;
@@ -1291,7 +1291,15 @@
       }
       if (ScrollTrigger && mode !== 'still') ScrollTrigger.refresh();
       trackTheme();
-      if (location.hash.length > 1) { const y = targetY(location.hash.slice(1)); if (y !== null) setTimeout(() => (lenis ? lenis.scrollTo(y, { immediate: true }) : w.scrollTo(0, y)), 60); }
+      // a link that arrives with #section (from a topic page, a post, a bookmark): go there, and go again while the page
+      // settles, because the pinned sheets are measured after the first jump (until 9 Dec 2026 a laptop landed mid-journey).
+      // It stops the moment the visitor moves the page themselves.
+      if (location.hash.length > 1) {
+        const id = location.hash.slice(1); let moved = false; const stop = () => { moved = true; };
+        ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(ev => w.addEventListener(ev, stop, { once: true, passive: true }));
+        const jump = () => { if (moved) return; const y = targetY(id); if (y !== null) { if (lenis) lenis.scrollTo(y, { immediate: true }); else w.scrollTo(0, y); } };
+        [60, 500, 1500, 3000].forEach(ms => setTimeout(jump, ms));
+      }
     };
     const fontsReady = d.fonts && d.fonts.ready ? Promise.race([d.fonts.ready, new Promise(r => setTimeout(r, 2500))]) : Promise.resolve();
     fontsReady.then(() => requestAnimationFrame(go));
