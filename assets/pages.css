@@ -1,5 +1,5 @@
-/* The topic pages and the questions page (tools/build_pages.py). Plain reading pages: no script, no motion.
-   Colours, type and the button are the home page's (assets/site.css), repeated here so these pages load 5 KB, not 150. */
+/* The plain reading pages: no script, no motion.
+   Colours, type and the button are the home page's, repeated here so these pages load 5 KB, not 150. */
 @font-face{font-family:'DM Serif Display';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/dm-serif-display-400.woff2) format('woff2')}
 @font-face{font-family:'DM Serif Display';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/dm-serif-display-400-italic.woff2) format('woff2')}
 @font-face{font-family:'Roboto';font-style:normal;font-weight:100 900;font-stretch:100%;font-display:swap;src:url(fonts/roboto-latin-var.woff2) format('woff2')}

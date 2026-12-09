@@ -492,7 +492,7 @@ html:not([data-mode="cinema"]) .close__mark{margin-left:calc(var(--spine-x) - va
 .foot__status{font-family:var(--mono);font-size:.72rem;letter-spacing:.03em}
 .foot__p a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
 .foot__p a:hover{color:#fff}
-/* the footer's links to the topic pages (written by tools/build_pages.py) */
+/* the footer's links to the topic pages */
 .foot__h{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#B5ADCC;margin-bottom:10px}
 .foot__nav ul{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.92rem}
 .foot__nav ul+.foot__h{margin-top:18px}
