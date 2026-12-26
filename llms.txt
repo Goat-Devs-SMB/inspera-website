@@ -32,6 +32,14 @@
 - [Your data](https://inspera.live/your-data/): Where a studio's records are kept in Inspera, what each role sees, the history kept on every record, and how lists and reports come out to Excel or CSV.
 - [Questions](https://inspera.live/questions/): What Inspera is, who it is for, what it covers, who sees what, how a studio gets started and where the data is kept.
 
+## Guides
+
+- [Fee to cash](https://inspera.live/fee-to-cash/): One design fee followed through Inspera: the contract's stages, the project and its hours, the client's approval, the invoice with GST, the receipt, and the money on one page.
+- [How to bill a fee by stage](https://inspera.live/bill-design-fees-by-stage/): A guide for design studios in India: split the fee by stage, agree what makes a stage billable, invoice on approval, and what the GST law says about which tax applies and when.
+- [How to get timesheets filled](https://inspera.live/get-timesheets-filled/): A guide for architecture and interior design studios: make the timesheet weekly, keep the rows few, show the budget, approve it every week, and chase the gaps early.
+- [How to see a project's profit](https://inspera.live/project-profit/): A guide for design studios: start from the fee by stage, keep invoiced and collected apart, cost the hours at what an hour really costs, and read the margin while the job runs.
+- [How to keep attendance on site days](https://inspera.live/site-attendance/): A guide for architecture and interior design studios: count a site day as a working day, log it against the project, approve it in the week, and close the month from one calendar.
+
 ## Seeing it
 
 - [Request a walkthrough](https://inspera.live/#walkthrough): we show Inspera on a project like yours.
